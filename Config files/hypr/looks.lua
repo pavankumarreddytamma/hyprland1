@@ -5,8 +5,8 @@
 
 hl.config({
     general = {
-        gaps_in  = 4,
-        gaps_out = 8,
+        gaps_in  = 2,
+        gaps_out = 0,
 
         border_size = 0,
 
@@ -26,8 +26,8 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 11,
-        rounding_power = 9,
+        rounding       = 0,
+        rounding_power = 8,
 
         -- Change transparency of focused and unfocused windows
         active_opacity   = 1.0,
@@ -35,12 +35,12 @@ hl.config({
 
         shadow = {
             enabled      = false,
-            range        = 12,
+            range        = 20,
             color        = "rgba(0000004d)",
         },
 
         blur = {
-            enabled   = true,
+            enabled   = false,
             size      = 13,
             passes    = 2,
             new_optimizations = true,
@@ -53,9 +53,6 @@ hl.config({
 
 	wobble = {
 		enabled = false,
-		stiffness = 200,
-		damping = 1,
-		mesh = 12
 	}
     },
 
@@ -64,7 +61,8 @@ hl.config({
     },   
 })
 
-hl.curve("premium", { type = "spring", mass = 1, stiffness = 90, dampening = 15 })
+hl.curve("premium", { type = "spring", mass = 1, stiffness = 400, dampening = 40 })
+hl.curve("fast", { type = "spring", mass = 1, stiffness = 800, dampening = 50 })
 hl.curve("spring", { type = "bezier", points = { {0.5, 0.9}, {0.1, 1.1} } })
 hl.curve("animation", {type = "bezier", points = {{0, 0},{0.3, 1},}})
 hl.curve("animation2", {type = "bezier", points = {{0.18, 1.35}, {0.40, 1.00},}})

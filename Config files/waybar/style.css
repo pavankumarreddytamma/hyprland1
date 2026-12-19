@@ -7,7 +7,7 @@
 }
 
 window#waybar {
-    background: transparent;
+    background: #1B1717;
 }
 
 #workspaces {
@@ -25,15 +25,15 @@ window#waybar {
 }
 
 #workspaces button.active {
-    color: #8CA4C6;
+    color: #EDEDED;
 }
 
 #clock {
-    color: #8CA4C6;
+    color: #EDEDED;
 }
 
 #battery {
-    color: #8CA4C6;
+    color: #EDEDED;
     margin-right: 16px;
 }
 
@@ -46,16 +46,16 @@ window#waybar {
 }
 
 #network {
-    color: #8CA4C6;
+    color: #EDEDED;
     margin-right: 12px;
 }
 
 #pulseaudio {
-    color: #8CA4C6;
+    color: #EDEDED;
     margin-right: 12px;
 }
 
 #backlight {
-    color: #8CA4C6;
+    color: #EDEDED;
     margin-right: 12px;
 }

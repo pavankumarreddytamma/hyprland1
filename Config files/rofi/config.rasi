@@ -1,6 +1,6 @@
 configuration {
     modi: "drun";
-    show-icons: true;
+    show-icons: false;
     display-drun: "";
     drun-display-format: "{name}";
     show-match: false;
@@ -11,9 +11,9 @@ configuration {
 
 * {
     background-color: transparent;
-    text: #8CA4C6;
-    bg: #1b1d2a;
-    hg: #292c40;
+    text: #EDEDED;
+    bg: #1B1717;
+    hg: #2E2727;
 }
 
 window {
@@ -23,21 +23,19 @@ window {
 mainbox {
     children:         [ inputbar, listview ];
     background-color: @bg;
-    border: 2px;
+    border: 0px;
     border-color: @text;
-    border-radius: 11px;
-    //border-radius: 11px;
+    border-radius: 0;
 }
 
 inputbar {
     margin:           16px 16px 16px 16px;
     padding:          12px 12px 12px 12px;
     background-color: @hg;
-    //border-radius:    12px;
+    border-radius:    0;
     children:         [ prompt,entry ];
-    border: 2px;
+    border: 0px;
     border-color: @text;
-    border-radius: 11px;
 }
 
 prompt {
@@ -65,8 +63,8 @@ element {
 
 element selected {
     background-color: @hg;
-    border: 2px;
-    border-radius: 11px;
+    border: 1px;
+    border-radius: 0;
     border-color: transparent;
 }
 

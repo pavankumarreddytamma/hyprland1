@@ -119,6 +119,7 @@ hl.bind("SUPER + G", function ()
         decoration = {
             shadow = { enabled = false },
             blur = { enabled = false },
+	    wobble = { enabled = false },
             rounding = 0   
         },
 
