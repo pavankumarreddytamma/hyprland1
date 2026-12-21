@@ -3,7 +3,7 @@
 ---------------------
 
 local terminal    = "kitty"
-local fileManager = "nemo"
+local fileManager = "luciole"
 local menu        = "rofi -show drun"
 local broswer     = "google-chrome-stable"
 
