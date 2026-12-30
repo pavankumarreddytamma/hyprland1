@@ -23,9 +23,9 @@ window {
 mainbox {
     children:         [ inputbar, listview ];
     background-color: @bg;
-    border: 0px;
+    border: 2px;
     border-color: @text;
-    border-radius: 0;
+    border-radius: 11;
 }
 
 inputbar {

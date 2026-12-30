@@ -5,10 +5,10 @@
 
 hl.config({
     general = {
-        gaps_in  = 2,
-        gaps_out = 0,
+        gaps_in  = 4,
+        gaps_out = 8,
 
-        border_size = 0,
+        border_size = 2,
 
         col = {
             active_border   =  "rgb(8CA4C6)",
@@ -26,7 +26,7 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 0,
+        rounding       = 12,
         rounding_power = 8,
 
         -- Change transparency of focused and unfocused windows
@@ -57,7 +57,7 @@ hl.config({
     },
 
     animations = {
-        enabled = false,
+        enabled = true,
     },   
 })
 
